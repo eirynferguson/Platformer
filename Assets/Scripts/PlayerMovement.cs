@@ -1,15 +1,20 @@
 using UnityEngine;
+using UnityEngine.UIElements;
 
 public class PlayerMovement : MonoBehaviour
 {
-    // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
-    {
-        
-    }
+    [SerializeField] private float moveSpeed = 5f;
 
-    // Update is called once per frame
-    void Update()
+    private PlayerControls playerControls;
+    private Vector2 movement;
+    private Rigidbody2D rbody;
+
+    private void Awake()
+    {
+        playerControls = new PlayerControls();
+        rbody = GetComponent<Rigidbody2D>();
+    }
+        private void OnEnable()
     {
         
     }
